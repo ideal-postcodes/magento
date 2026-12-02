@@ -68,7 +68,7 @@
       "@semantic-release/github"
     ]
   },
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "dependencies": {
     "@ideal-postcodes/address-finder": "~5.2.16",
     "@ideal-postcodes/postcode-lookup": "~3.1.6"
